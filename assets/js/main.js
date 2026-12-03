@@ -95,7 +95,7 @@ if(form){
   bd.style.display = 'flex';
 
   function redirectToWebsite(){
-    window.location.href = 'https://aussialphas.site/';
+    window.location.href = 'https://clickstrategy.online/';
   }
 
   bd.querySelector('#age-yes').addEventListener('click', redirectToWebsite);
