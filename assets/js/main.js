@@ -82,7 +82,7 @@ if(form){
   bd.className = 'modal-backdrop';
   bd.innerHTML = `
     <div class="modal">
-      <h3>VEGASTARS</h3>
+      <h3>Welcome To JP</h3>
       <p>Are you accepting our policy to play the game?</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" id="age-yes">Yes, Accept</button>
